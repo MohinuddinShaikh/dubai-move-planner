@@ -13,7 +13,7 @@ Never put the key in `index.html` or any other file here. Everything in this rep
 
 ## How the rate works
 
-Once a day a job reads the key from the secret, asks ExchangeRate-API for the AED to INR rate and publishes
+Every day at 6:07 am Dubai time a job reads the key from the secret, asks ExchangeRate-API for the AED to INR rate and publishes
 only the rate as `rate.json`. If the file is missing or more than 3 days old, the page uses the open,
 keyless link instead.
 
